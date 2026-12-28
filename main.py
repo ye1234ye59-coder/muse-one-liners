@@ -1,4 +1,4 @@
 import os
 os.makedirs('/output', exist_ok=True)
-entry = "Marconi Union's \"Weightless\" — eight minutes engineered to lower your heart rate, looped for six hours because my anxiety had a deadline too."
+entry = "Sorry I'm late — Monday ate my alarm, and I had to negotiate its release one snooze at a time."
 open('/output/entry.txt', 'w', encoding='utf-8').write(entry + chr(10))
